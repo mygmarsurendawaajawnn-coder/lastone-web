@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="adm-body" style="cursor:auto">
+
+<!-- ═══ SIDEBAR ═══ -->
+<aside class="adm-sidebar">
+  <div class="adm-logo">
+    <span class="adm-logo-dot"></span>
+    Admin Panel
+  </div>
+  <nav class="adm-nav">
+    <button class="adm-nav-btn" data-panel="dash">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      Хяналтын самбар
+    </button>
+    <button class="adm-nav-btn" data-panel="profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      Профайл
+    </button>
+    <button class="adm-nav-btn" data-panel="skills">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5 2 7L12 17l-6.5 3.5 2-7L2 9h7z"/></svg>
+      Ур чадварууд
+    </button>
+    <button class="adm-nav-btn" data-panel="experience">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+      Туршлага
+    </button>
+    <button class="adm-nav-btn" data-panel="projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      Төслүүд
+    </button>
+    <button class="adm-nav-btn" data-panel="contacts">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Мессежүүд
+    </button>
+    <button class="adm-nav-btn" data-panel="settings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      Тохиргоо
+    </button>
+  </nav>
+  <div class="adm-footer">
+    <button class="adm-nav-btn" id="logoutBtn" style="color:#ff7070">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      Гарах
+    </button>
+    <a href="index.html" class="adm-nav-btn" style="margin-top:4px;text-decoration:none" target="_blank">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      Вэбсайт харах
+    </a>
+  </div>
+</aside>
+
+<!-- ═══ MAIN ═══ -->
+<main class="adm-main">
+  <div class="adm-topbar">
+    <h1 class="adm-page-title" id="pageTitle">Хяналтын самбар</h1>
+  </div>
+
+  <!-- ── DASHBOARD ── -->
+  <div class="adm-panel" id="p-dash">
+    <div class="adm-stats-row">
+      <div class="adm-stat-card">
+        <h3>Ур чадварууд</h3>
+        <div class="val" id="ds-skills">0</div>
+        <div class="sub">нийт</div>
+      </div>
+      <div class="adm-stat-card">
+        <h3>Туршлага</h3>
+        <div class="val" id="ds-exp">0</div>
+        <div class="sub">нийт</div>
+      </div>
+      <div class="adm-stat-card">
+        <h3>Төслүүд</h3>
+        <div class="val" id="ds-projects">0</div>
+        <div class="sub">нийт</div>
+      </div>
+      <div class="adm-stat-card">
+        <h3>Мессежүүд</h3>
+        <div class="val" id="ds-messages">0</div>
+        <div class="sub" id="ds-unread">0 уншаагүй</div>
+      </div>
+    </div>
+    <div class="adm-table-wrap">
+      <div class="adm-table-head">
+        <h3>Сүүлийн мессежүүд</h3>
+      </div>
+      <table>
+        <thead><tr><th>Нэр</th><th>И-мэйл</th><th>Сэдэв</th><th>Огноо</th><th>Төлөв</th></tr></thead>
+        <tbody id="recentMsgs"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── PROFILE ── -->
+  <div class="adm-panel" id="p-profile">
+    <form class="adm-form" id="profileForm">
+      <h3>Үндсэн мэдээлэл</h3>
+      <div class="adm-row">
+        <div class="adm-fg"><label>Бүтэн нэр *</label><input id="pf-name" placeholder="Таны бүтэн нэр"></div>
+        <div class="adm-fg"><label>Мэргэжил / Гарчиг *</label><input id="pf-role" placeholder="Full Stack Developer"></div>
+      </div>
+      <div class="adm-fg"><label>Статус</label><input id="pf-status" placeholder="Ажлын боломжтой"></div>
+      <div class="adm-fg"><label>Намтар / Bio</label><textarea id="pf-bio" rows="4" placeholder="Өөрийнхөө тухай бичнэ үү..."></textarea></div>
+    </form>
+
+    <div class="adm-form">
+      <h3>Холбоо барих мэдээлэл</h3>
+      <div class="adm-row">
+        <div class="adm-fg"><label>И-мэйл</label><input id="pf-email" placeholder="email@example.com"></div>
+        <div class="adm-fg"><label>Утас</label><input id="pf-phone" placeholder="+976 9999-9999"></div>
+      </div>
+      <div class="adm-fg"><label>Байршил</label><input id="pf-location" placeholder="Улаанбаатар, Монгол"></div>
+      <div class="adm-row">
+        <div class="adm-fg"><label>GitHub URL</label><input id="pf-github" placeholder="https://github.com/..."></div>
+        <div class="adm-fg"><label>LinkedIn URL</label><input id="pf-linkedin" placeholder="https://linkedin.com/in/..."></div>
+      </div>
+      <div class="adm-fg"><label>Холбоо барих хэсгийн мессеж</label><textarea id="pf-contactMsg" rows="2"></textarea></div>
+    </div>
+
+    <div class="adm-form">
+      <h3>Статистик тоонууд</h3>
+      <div class="adm-row" style="grid-template-columns:1fr 1fr 1fr">
+        <div class="adm-fg"><label>Жилийн туршлага</label><input id="pf-years" placeholder="3"></div>
+        <div class="adm-fg"><label>Дууссан төсөл</label><input id="pf-projects" placeholder="20"></div>
+        <div class="adm-fg"><label>Клиент</label><input id="pf-clients" placeholder="15"></div>
+      </div>
+    </div>
+
+    <div class="adm-form">
+      <h3>Hero floating карт текстүүд</h3>
+      <div class="adm-row" style="grid-template-columns:1fr 1fr 1fr">
+        <div class="adm-fg"><label>Карт 1</label><input id="pf-skill1" placeholder="React.js"></div>
+        <div class="adm-fg"><label>Карт 2</label><input id="pf-skill2" placeholder="Node.js"></div>
+        <div class="adm-fg"><label>Карт 3</label><input id="pf-skill3" placeholder="Firebase"></div>
+      </div>
+    </div>
+
+    <div class="adm-form">
+      <h3>Зургууд</h3>
+      <div class="adm-row">
+        <div class="adm-fg">
+          <label>Профайл зураг (Avatar)</label>
+          <input type="file" id="pf-avatar-input" accept="image/*" style="padding:8px">
+          <img id="pf-avatar-prev" src="" style="display:none;width:100px;height:100px;border-radius:50%;object-fit:cover;margin-top:8px;border:2px solid var(--border2)">
+        </div>
+        <div class="adm-fg">
+          <label>About хэсгийн зураг</label>
+          <input type="file" id="pf-aboutimg-input" accept="image/*" style="padding:8px">
+          <img id="pf-aboutimg-prev" src="" style="display:none;width:100px;height:130px;border-radius:12px;object-fit:cover;margin-top:8px;border:2px solid var(--border2)">
+        </div>
+      </div>
+    </div>
+
+    <div class="adm-form">
+      <h3>Footer текст</h3>
+      <div class="adm-fg"><input id="pf-footerText" placeholder="© 2025 Portfolio..."></div>
+    </div>
+
+    <div class="adm-actions">
+      <button class="btn btn-p" id="saveProfileBtn" type="button">
+        Бүгдийг хадгалах
+      </button>
+    </div>
+  </div>
+
+  <!-- ── SKILLS ── -->
+  <div class="adm-panel" id="p-skills">
+    <div class="adm-form" id="addSkillForm-wrap">
+      <h3>Шинэ ур чадвар нэмэх</h3>
+      <form id="addSkillForm" style="display:flex;gap:12px;align-items:flex-end">
+        <div class="adm-fg" style="flex:1;margin:0">
+          <label>Ур чадварын нэр</label>
+          <input id="skill-name" placeholder="жнь: TypeScript, Docker...">
+        </div>
+        <button class="btn btn-p" type="submit">Нэмэх</button>
+      </form>
+    </div>
+    <div class="adm-table-wrap">
+      <div class="adm-table-head"><h3>Ур чадварын жагсаалт</h3></div>
+      <table>
+        <thead><tr><th>Нэр</th><th style="width:60px">Устгах</th></tr></thead>
+        <tbody id="skills-list"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── EXPERIENCE ── -->
+  <div class="adm-panel" id="p-experience">
+    <div class="adm-form" id="exp-form-wrap">
+      <h3 id="exp-form-title">Шинэ туршлага нэмэх</h3>
+      <form id="expForm">
+        <div class="adm-row">
+          <div class="adm-fg"><label>Албан тушаал *</label><input id="exp-role" placeholder="Senior Developer"></div>
+          <div class="adm-fg"><label>Компани / Байгууллага *</label><input id="exp-company" placeholder="Tech Company LLC"></div>
+        </div>
+        <div class="adm-fg"><label>Хугацаа</label><input id="exp-period" placeholder="2022 — Одоо"></div>
+        <div class="adm-fg"><label>Тайлбар</label><textarea id="exp-desc" rows="3" placeholder="Хийсэн ажил, амжилтуудаа бичнэ үү..."></textarea></div>
+        <div class="adm-fg"><label>Технологийн шошго (таслалаар тусгаарлана)</label><input id="exp-tags" placeholder="React,Node.js,MongoDB"></div>
+        <div class="adm-actions">
+          <button class="btn btn-p" type="submit">Хадгалах</button>
+          <button class="btn btn-o" type="button" id="exp-cancel" style="display:none">Цуцлах</button>
+        </div>
+      </form>
+    </div>
+    <div class="adm-table-wrap" style="margin-top:22px">
+      <div class="adm-table-head"><h3>Туршлагын жагсаалт</h3></div>
+      <table>
+        <thead><tr><th>Албан тушаал</th><th>Компани</th><th>Хугацаа</th><th style="width:80px">Үйлдэл</th></tr></thead>
+        <tbody id="exp-list"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── PROJECTS ── -->
+  <div class="adm-panel" id="p-projects">
+    <div class="adm-form" id="pr-form-wrap">
+      <h3 id="pr-form-title">Шинэ төсөл нэмэх</h3>
+      <form id="projForm">
+        <div class="adm-row">
+          <div class="adm-fg"><label>Төслийн нэр *</label><input id="pr-title" placeholder="My Awesome Project"></div>
+          <div class="adm-fg">
+            <label>Ангилал *</label>
+            <select id="pr-category">
+              <option value="Web App">Web App</option>
+              <option value="Mobile">Mobile</option>
+              <option value="Dashboard">Dashboard</option>
+              <option value="API">API</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="adm-fg"><label>Тайлбар</label><textarea id="pr-desc" rows="3" placeholder="Төслийнхөө тухай тайлбарлана уу..."></textarea></div>
+        <div class="adm-fg"><label>Технологийн шошго (таслалаар)</label><input id="pr-tags" placeholder="React,Node.js,Firebase"></div>
+        <div class="adm-row">
+          <div class="adm-fg"><label>Emoji (зурагнаас хамааралтай)</label><input id="pr-emoji" placeholder="💻"></div>
+          <div class="adm-fg"><label>GitHub URL</label><input id="pr-github" placeholder="https://github.com/..."></div>
+        </div>
+        <div class="adm-fg"><label>Demo URL</label><input id="pr-demo" placeholder="https://..."></div>
+        <div class="adm-fg">
+          <label>Зураг (2MB хүртэл)</label>
+          <input type="file" id="pr-img-input" accept="image/*" style="padding:8px">
+          <input type="hidden" id="pr-img-data">
+          <img id="pr-img-prev" src="" style="display:none;width:200px;height:112px;border-radius:10px;object-fit:cover;margin-top:8px;border:1px solid var(--border2)">
+        </div>
+        <div class="adm-actions">
+          <button class="btn btn-p" type="submit">Хадгалах</button>
+          <button class="btn btn-o" type="button" id="pr-cancel" style="display:none">Цуцлах</button>
+        </div>
+      </form>
+    </div>
+    <div class="adm-table-wrap" style="margin-top:22px">
+      <div class="adm-table-head"><h3>Төслүүдийн жагсаалт</h3></div>
+      <table>
+        <thead><tr><th>Нэр</th><th>Ангилал</th><th>Технологи</th><th style="width:80px">Үйлдэл</th></tr></thead>
+        <tbody id="proj-list"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── CONTACTS ── -->
+  <div class="adm-panel" id="p-contacts">
+    <div class="adm-table-wrap">
+      <div class="adm-table-head">
+        <h3>Ирсэн мессежүүд</h3>
+      </div>
+      <table>
+        <thead><tr><th>Нэр</th><th>И-мэйл</th><th>Сэдэв</th><th>Мессеж</th><th>Огноо</th><th style="width:80px">Үйлдэл</th></tr></thead>
+        <tbody id="contacts-list"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── SETTINGS ── -->
+  <div class="adm-panel" id="p-settings">
+    <div class="adm-form" style="max-width:460px">
+      <h3>Нууц үг солих</h3>
+      <form id="settingsForm">
+        <div class="adm-fg"><label>Шинэ нууц үг</label><input type="password" id="set-pass" placeholder="••••••••"></div>
+        <div class="adm-fg"><label>Нууц үг давтах</label><input type="password" id="set-pass2" placeholder="••••••••"></div>
+        <div class="adm-actions">
+          <button class="btn btn-p" type="submit">Хадгалах</button>
+        </div>
+      </form>
+    </div>
+    <div class="adm-form" style="max-width:460px;margin-top:20px">
+      <h3 style="color:#ff7070">Аюулгүй байдал</h3>
+      <p style="font-size:.88rem;color:var(--text2);margin-bottom:16px">Бүх portfolio өгөгдлийг localStorage-аас устгана. Энэ үйлдлийг буцааж болохгүй!</p>
+      <button class="btn" style="background:rgba(255,80,80,.12);color:#ff7070;border:1px solid rgba(255,80,80,.2)" onclick="if(confirm('Бүх өгөгдлийг устгах уу?')){localStorage.clear();sessionStorage.clear();location.href='login.html'}">
+        Бүх өгөгдлийг цэвэрлэх
+      </button>
+    </div>
+  </div>
+
+</main>
+
+<!-- NOTIFICATION -->
+<div class="notif" id="notif"></div>
+
+<script src="js/data.js"></script>
+<script src="js/admin.js"></script>
+
+<!-- Fix: profileForm save button wires to the real first form -->
+
+</body>
+</html>

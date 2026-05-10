@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>М.Даваажав — Software Engineer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cur"></div>
+<div id="cur2"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">
+    <span class="nav-dot"></span>
+    <span>Даваажав</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home" class="on">Нүүр</a></li>
+    <li><a href="#about">Миний тухай</a></li>
+    <li><a href="#experience">Туршлага</a></li>
+    <li><a href="#projects">Төслүүд</a></li>
+    <li><a href="#contact">Холбоо барих</a></li>
+    <li><a href="login.html">Админ</a></li>
+  </ul>
+  <button class="nav-hbtn" id="menuBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="drawer" id="drawer">
+  <ul>
+    <li><a href="#home">Нүүр</a></li>
+    <li><a href="#about">Миний тухай</a></li>
+    <li><a href="#experience">Туршлага</a></li>
+    <li><a href="#projects">Төслүүд</a></li>
+    <li><a href="#contact">Холбоо барих</a></li>
+    <li><a href="login.html">Админ</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section id="home">
+  <div class="hero-bg">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Суралцаж байгаа</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line">Сайн уу, Би</span>
+        <span class="hero-name">Даваажав</span>
+        <span class="hero-role">Software Engineer</span>
+      </h1>
+      <p class="hero-desc">Технологи болон бүтээлч шийдлүүдийг нэгтгэн хэрэглэгчдэд үнэ цэнэтэй бүтээгдэхүүн туурвахыг хүсдэг инженер.
+         Шинэ технологиуд болон сонирхолтой сорилт зэргүүдэд дуртай.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-p">Төслүүд харах</a>
+        <a href="#contact"  class="btn btn-o">Холбоо барих</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Жилийн туршлага</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">20+</span><span class="stat-l">Дууссан төсөл</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">15+</span><span class="stat-l">Сэтгэл ханасан клиент</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="av-wrap">
+        <div class="av-ring"></div>
+        <div class="av-ring av-ring2"></div>
+        <!-- Зураг байвал дараах мөрийг uncomment хийгээд src-г өөрчилнө үү: -->
+        <img class="av-img loaded" src="avatar.jpg" alt="Avatar">
+        <!-- <div class="av-ph">
+          <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="30" r="18" fill="currentColor" opacity=".3"/><ellipse cx="40" cy="70" rx="28" ry="16" fill="currentColor" opacity=".2"/></svg>
+        </div> -->
+      </div>
+      <div class="fl-cards">
+        <div class="fc fc1"><span>⚡</span><p>React.js</p></div>
+        <div class="fc fc2"><span>🛠</span><p>Node.js</p></div>
+        <div class="fc fc3"><span>🔥</span><p>Firebase</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">01 — Миний тухай</span>
+      <h2 class="sec-title">Намайг <em>танилцуулъя</em></h2>
+    </div>
+    <div class="about-grid">
+      <div style="position:relative">
+        <div class="about-frame">
+          <img class="loaded" src="me.jpg" alt="About">
+          <div class="about-ph">
+            <svg viewBox="0 0 200 260" fill="none"><circle cx="100" cy="90" r="48" fill="rgba(255,255,255,0.08)"/><ellipse cx="100" cy="210" rx="72" ry="38" fill="rgba(255,255,255,0.05)"/></svg>
+          </div>
+        </div>
+        <div class="exp-badge">
+          <b>3</b>
+          <small>жил</small>
+          <p>туршлага</p>
+        </div>
+      </div>
+      <div>
+        <p class="about-bio">
+          Би Даваажав — Software Engineer. Их засаг их сургуулийн 3-дугаар курсын оюутан.
+           Технологи болон бүтээлч шийдлүүдийг нэгтгэн хэрэглэгчдэд зориулж үнэ цэнэтэй бүтээгдэхүүн туурвадаг инженер болно. 
+           JavaScript, React, Node.js болон үүлэн технологиудад тулгуурласан шийдлүүдийг хөгжүүлдэг. 
+           Шинэ технологиуд болон сонирхолтой төслүүдэд шинэлэг санаа эрэлхийлэхийг эрмэлдэг суралцагч байна.
+        </p>
+        <div class="skills-label">Ур чадварууд</div>
+        <div class="chips">
+          <span class="chip">JavaScript</span>
+          <span class="chip">Python</span>
+          <span class="chip">React.js</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Java</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Firebase</span>
+          <span class="chip">Flutter</span>
+          <span class="chip">HTML &amp; CSS</span>
+          <span class="chip">Git &amp; GitHub</span>
+          <span class="chip">REST API</span>
+          <span class="chip">Figma</span>
+        </div>
+        <div class="socials">
+          <a class="soc-btn" href="https://github.com" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a class="soc-btn" href="https://linkedin.com" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ EXPERIENCE ═══════════ -->
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">02 — Туршлага</span>
+      <h2 class="sec-title">Ажлын <em>замнал</em></h2>
+    </div>
+    <div class="tl">
+
+      <div class="tl-item" style="transition-delay:0s">
+        <div class="tl-top">
+          <span class="tl-role">Senior Software Engineer</span>
+          <span class="tl-period">2023 — Одоо</span>
+        </div>
+        <div class="tl-company">Ikh zasag university</div>
+        <div class="tl-desc">Их сургуульдаа суралцах явцдаа өөрийгөө хөгжүүлж, багш нараасаа олон зүйлийг суралцаж байна.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">React</span>
+          <span class="tl-tag">Java</span>
+          <span class="tl-tag">Node.js</span>
+          <span class="tl-tag">Python</span>
+          <span class="tl-tag">Flutter</span>
+          <span class="tl-tag">MySQL</span>
+        </div>
+      </div>
+
+      <div class="tl-item" style="transition-delay:0.08s">
+        <div class="tl-top">
+          <span class="tl-role">Full Stack Developer</span>
+          <span class="tl-period">June 2025 — July 2023</span>
+        </div>
+        <div class="tl-company">Sodon Solution LLC</div>
+        <div class="tl-desc">Танилцах дадлагаараа Содон компани дээр дадлага хийж, 
+          багаар ажиллах чадвараа дээшлүүлж, хичээл онолоос олж авсан мэдлэгээ илүү их бататгаж чадсан. 
+          Дадлагын хугацаандаа хоёр вебсайтын front-end хэсгийг хөгжүүлж 1 төслийн мөн front-end загварыг хөгжүүлсэн болно.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">HTML</span>
+          <span class="tl-tag">CSS</span>
+          <span class="tl-tag">JavaScript</span>
+          <span class="tl-tag">React JS</span>
+          <span class="tl-tag">SQL</span>
+        </div>
+      </div>
+
+      <div class="tl-item" style="transition-delay:0.16s">
+        <div class="tl-top">
+          <span class="tl-role">Junior Web Developer</span>
+          <span class="tl-period">2020 — 2021</span>
+        </div>
+        <div class="tl-company">Digital Agency MN</div>
+        <div class="tl-desc">HTML, CSS, JavaScript ашиглан корпорат вэбсайтуудыг хөгжүүлсэн. Responsive дизайн болон вэб хөгжүүлэлтийн үндсийг эзэмшиж, 10+ вэбсайт амжилттай нийтэлсэн.</div>
+        <div class="tl-tags">
+          <span class="tl-tag">HTML</span>
+          <span class="tl-tag">CSS</span>
+          <span class="tl-tag">JavaScript</span>
+          <span class="tl-tag">PHP</span>
+          <span class="tl-tag">MySQL</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">03 — Төслүүд</span>
+      <h2 class="sec-title">Сонгосон <em>бүтээлүүд</em></h2>
+    </div>
+
+    <div class="filter-row" id="filterRow">
+      <button class="fbtn on" data-cat="all">Бүгд</button>
+      <button class="fbtn" data-cat="Web App">Web App</button>
+      <button class="fbtn" data-cat="Mobile">Mobile</button>
+      <button class="fbtn" data-cat="Dashboard">Dashboard</button>
+      <button class="fbtn" data-cat="API">API</button>
+    </div>
+
+    <div class="proj-grid" id="projGrid">
+
+      <div class="pcard" data-cat="Dashboard">
+        <div class="pcard-img">
+          <div class="pcard-img-ph">🛍️</div>
+          <span class="pcard-badge">Dashboard</span>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-title">Psychology test</div>
+          <div class="pcard-desc">PHP болон PHPMYADMIN ашигласан сэтгэл зүйн тестийн систем. 
+            Сэтгэл зүйн тест бөглөж түүндээ тохирсон ном болон зөвлөгөө өгөх систем.</div>
+          <div class="pcard-foot">
+            <div class="pcard-tags">
+              <span class="ptag">PHP</span><span class="ptag">HTML/CSS</span><span class="ptag">MySQL</span>
+            </div>
+            <div class="pcard-links">
+              <a href="https://github.com" target="_blank" class="plink" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://example.com" target="_blank" class="plink" title="Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard" data-cat="Mobile">
+        <div class="pcard-img">
+          <div class="pcard-img-ph">📋</div>
+          <span class="pcard-badge">Mobile</span>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-title">Ikh zasag app</div>
+          <div class="pcard-desc">Flutter дээр Dart хэл ашиглан хийсэн их засаг их сургуулийн апп. Offline горим, бодит цагийн sync функц.</div>
+          <div class="pcard-foot">
+            <div class="pcard-tags">
+              <span class="ptag">Flutter</span><span class="ptag">Dart</span><span class="ptag">Firebase</span>
+            </div>
+            <div class="pcard-links">
+              <a href="https://github.com" target="_blank" class="plink" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard" data-cat="Web App">
+        <div class="pcard-img">
+          <div class="pcard-img-ph">📊</div>
+          <span class="pcard-badge">Web App</span>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-title">Room24</div>
+          <div class="pcard-desc">Дадлагын хугацаанд ажилласан website. REact JS болон HTML, CSS ашиглан хийсэн. Энэ нь эмэгтэйчүүдэд зориулсан сайт юм.</div>
+          <div class="pcard-foot">
+            <div class="pcard-tags">
+              <span class="ptag">React JS</span><span class="ptag">Javacsript</span><span class="ptag">HTML, CSS</span>
+            </div>
+            <div class="pcard-links">
+              <a href="https://github.com" target="_blank" class="plink" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://example.com" target="_blank" class="plink" title="Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard" data-cat="Dashboard">
+        <div class="pcard-img">
+          <div class="pcard-img-ph">🔗</div>
+          <span class="pcard-badge">Best Survey LLC</span>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-title">Best Survey LLC</div>
+          <div class="pcard-desc">Дадлагын хугацаанд ажилласан website. REact JS болон HTML,CSS ашиглан хийсэн. Энэ нь  сайт юм.</div>
+          <div class="pcard-foot">
+            <div class="pcard-tags">
+              <span class="ptag">React JS</span><span class="ptag">HTML/CSS</span><span class="ptag">Javascript</span>
+            </div>
+            <div class="pcard-links">
+              <a href="https://github.com" target="_blank" class="plink" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-tag">04 — Холбоо барих</span>
+      <h2 class="sec-title">Хамтран <em>ажиллацгаая</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-intro">Шинэ төсөл эсвэл хамтын ажиллагааны талаар ярилцахад бэлэн байна. Дуртай сэдвийн хүрээнд хамтран ажиллацгаая.</p>
+        <div class="c-items">
+          <div class="c-item"><span class="c-icon">✉</span><span>mygmarsurendawaajawnn@gmail.com</span></div>
+          <div class="c-item"><span class="c-icon">☏</span><span>+976 8592-3594</span></div>
+          <div class="c-item"><span class="c-icon">⌖</span><span>Улаанбаатар, Монгол</span></div>
+        </div>
+      </div>
+      <form class="c-form" id="contactForm" novalidate>
+        <div class="fg"><label>Нэр *</label><input type="text" id="fName" placeholder="Таны нэр" required></div>
+        <div class="fg"><label>И-мэйл *</label><input type="email" id="fEmail" placeholder="email@example.com" required></div>
+        <div class="fg"><label>Сэдэв</label><input type="text" id="fSubject" placeholder="Яриа сэдэв"></div>
+        <div class="fg"><label>Мессеж *</label><textarea id="fMsg" rows="5" placeholder="Таны мессеж..." required></textarea></div>
+        <button type="submit" class="btn btn-p btn-full">
+          <span>Илгээх</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+        </button>
+        <div class="f-status" id="fStatus"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <p>© 2025 М.Даваажав. Бүх эрх хуулиар хамгаалагдсан.</p>
+  </div>
+</footer>
+
+<!-- main.js: cursor, nav, scroll observers -->
+<script src="main.js"></script>
+
+<script>
+/* ── Project filter (data.js-гүй, шууд HTML дата-cat ашиглана) ── */
+(function () {
+  const filterRow = document.getElementById('filterRow');
+  const projGrid  = document.getElementById('projGrid');
+  if (!filterRow || !projGrid) return;
+
+  filterRow.addEventListener('click', function (e) {
+    const btn = e.target.closest('.fbtn');
+    if (!btn) return;
+    const cat = btn.dataset.cat;
+    filterRow.querySelectorAll('.fbtn').forEach(function (b) {
+      b.classList.toggle('on', b === btn);
+    });
+    projGrid.querySelectorAll('.pcard').forEach(function (card) {
+      card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+    });
+  });
+})();
+
+/* ── Contact form (data.js-гүй) ── */
+(function () {
+  const form   = document.getElementById('contactForm');
+  const status = document.getElementById('fStatus');
+  if (!form) return;
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name    = document.getElementById('fName').value.trim();
+    const email   = document.getElementById('fEmail').value.trim();
+    const message = document.getElementById('fMsg').value.trim();
+
+    if (!name || !email || !message) {
+      showStatus('Нэр, и-мэйл болон мессежийг бөглөнө үү.', 'err'); return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showStatus('И-мэйл хаяг буруу байна.', 'err'); return;
+    }
+    form.reset();
+    showStatus('Мессеж амжилттай илгээгдлээ! Удахгүй холбогдно.', 'ok');
+  });
+
+  function showStatus(msg, type) {
+    status.textContent = msg;
+    status.className = 'f-status ' + type;
+    setTimeout(function () { status.className = 'f-status'; }, 4000);
+  }
+})();
+
+/* ── Reveal on scroll ── */
+(function () {
+  const obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('vis'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.tl-item, .pcard').forEach(function (el) { obs.observe(el); });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Нэвтрэх</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="cursor:auto">
+<div class="login-wrap">
+  <div class="login-box">
+    <div class="login-logo">Admin <span>Panel</span></div>
+
+    <div class="fg">
+      <label>Нэвтрэх нэр</label>
+      <input type="text" id="l-user" value="admin" autocomplete="username">
+    </div>
+    <div class="fg">
+      <label>Нууц үг</label>
+      <input type="password" id="l-pass" placeholder="••••••••" autocomplete="current-password">
+    </div>
+
+    <div style="margin-top:8px">
+      <button class="btn btn-p btn-full" id="loginBtn">Нэвтрэх</button>
+    </div>
+
+    <div class="f-status" id="loginStatus" style="margin-top:14px"></div>
+
+    <p style="text-align:center;margin-top:20px;font-size:.8rem;color:var(--text3)">
+      Анхдагч нууц үг: <code style="color:var(--accent)">admin123</code>
+    </p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script>
+  // Auto-redirect if already logged in
+  if (DB.isLoggedIn()) window.location.href = 'admin.html';
+
+  document.getElementById('loginBtn').addEventListener('click', doLogin);
+  document.getElementById('l-pass').addEventListener('keydown', e => {
+    if (e.key === 'Enter') doLogin();
+  });
+
+  function doLogin() {
+    const pass = document.getElementById('l-pass').value;
+    const st   = document.getElementById('loginStatus');
+    if (DB.login(pass)) {
+      window.location.href = 'admin.html';
+    } else {
+      st.textContent = 'Нууц үг буруу байна.';
+      st.className = 'f-status err';
+      setTimeout(() => st.className = 'f-status', 3000);
+      document.getElementById('l-pass').value = '';
+      document.getElementById('l-pass').focus();
+    }
+  }
+</script>
+</body>
+</html>
